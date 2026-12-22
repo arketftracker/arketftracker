@@ -1,0 +1,93 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-rc\\.[0-9]+)?$"
+    },
+    "verified": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date"
+    },
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Stable record key within its collection."
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Editorial wording of the investor question."
+          },
+          "answer": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Answer for the stated scope and dates."
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(ARK|S[0-9]{3})$"
+            },
+            "description": "Foreign keys into source-verification."
+          },
+          "page": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^https://arketftracker[.]com/",
+            "description": "Canonical page on the project website."
+          },
+          "intent": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^P[1-6]-[0-9]{2}(-[A-Z]+)?$",
+            "description": "Stable question key. The editorial research crosswalk stays private."
+          },
+          "as_of": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Snapshot cutoff in Eastern Time. Null indicates a general method. Event dates appear in the text."
+          }
+        },
+        "required": [
+          "id",
+          "question",
+          "answer",
+          "sources",
+          "page",
+          "intent",
+          "as_of"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "version",
+    "verified",
+    "records"
+  ],
+  "additionalProperties": false
+}

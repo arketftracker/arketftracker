@@ -1,0 +1,127 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-rc\\.[0-9]+)?$"
+    },
+    "verified": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date"
+    },
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Stable record key within its collection."
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Published heading."
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Source page meta description."
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Article section or research format."
+          },
+          "page": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^https://arketftracker[.]com/",
+            "description": "Canonical page on the project website."
+          },
+          "date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[0-9]{4}$"
+              }
+            ],
+            "description": "Date displayed by the source, or the year when finer detail is unavailable."
+          },
+          "date_kind": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Meaning of the displayed date."
+          },
+          "work_version": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Published work version, null if unspecified."
+          },
+          "original": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^https://",
+            "description": "Primary work URL. A DOI link identifies the cited version when available."
+          },
+          "author": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Published author name."
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(ARK|S[0-9]{3})$"
+            },
+            "description": "Foreign keys into source-verification."
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "summary",
+          "category",
+          "page",
+          "date",
+          "date_kind",
+          "work_version",
+          "original",
+          "author",
+          "sources"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "version",
+    "verified",
+    "records"
+  ],
+  "additionalProperties": false
+}
