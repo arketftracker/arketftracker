@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Credit Jeff and cite the repository revision you consulted. Cite linked research separately."
+title: "ARKETFTRACKER Knowledge Base"
+authors:
+  - family-names: "Jeff"
+    orcid: "https://orcid.org/0009-0004-4782-8312"
+url: "https://github.com/arketftracker/arketftracker"
+license: CC-BY-4.0
