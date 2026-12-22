@@ -1,0 +1,69 @@
+{
+  "version": "2.0.0",
+  "verified": "2026-12-22",
+  "records": [
+    {
+      "id": "trades",
+      "description": "Filter daily activity by fund and date. Check price coverage before comparing estimated values.",
+      "sources": [
+        "S020",
+        "S004"
+      ],
+      "page": "https://arketftracker.com/"
+    },
+    {
+      "id": "holdings",
+      "description": "Rank positions within a fund by reported market value.",
+      "sources": [
+        "S002",
+        "S004"
+      ],
+      "page": "https://arketftracker.com/etfs/arkk"
+    },
+    {
+      "id": "combined",
+      "description": "Compare securities across the six active ETFs and check for excluded rows.",
+      "sources": [
+        "S003",
+        "S004"
+      ],
+      "page": "https://arketftracker.com/etfs/combined"
+    },
+    {
+      "id": "history",
+      "description": "Compare dated trades with changes in a reported position.",
+      "sources": [
+        "S012",
+        "S004"
+      ],
+      "page": "https://arketftracker.com/etfs/combined/stocks/tsla"
+    },
+    {
+      "id": "overlap",
+      "description": "Check which active funds reported a position in the same security.",
+      "sources": [
+        "S009",
+        "S004"
+      ],
+      "page": "https://arketftracker.com/etfs/combined/stocks/nvda"
+    },
+    {
+      "id": "insights",
+      "description": "Read dated stock and portfolio analyses.",
+      "sources": [
+        "S019",
+        "S004"
+      ],
+      "page": "https://arketftracker.com/insights"
+    },
+    {
+      "id": "research",
+      "description": "Find methods, validation datasets and reproducible examples.",
+      "sources": [
+        "S022",
+        "S004"
+      ],
+      "page": "https://arketftracker.com/research"
+    }
+  ]
+}

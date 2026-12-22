@@ -1,0 +1,96 @@
+{
+  "version": "2.0.0",
+  "verified": "2026-12-22",
+  "records": [
+    {
+      "id": "R1",
+      "title": "Reading ARK Invest ETF Disclosures: A Guide to Data Quality and Portfolio Concentration",
+      "summary": "The report explains how gaps in ARK disclosures affect comparisons and which holdings to include in a concentration calculation.",
+      "category": "Report",
+      "page": "https://arketftracker.com/research/methods-report",
+      "date": "2026-12-20",
+      "date_kind": "publication",
+      "work_version": "1.0",
+      "original": "https://doi.org/10.5281/zenodo.25440038",
+      "author": "Jeff",
+      "sources": [
+        "S023"
+      ]
+    },
+    {
+      "id": "R2",
+      "title": "ETF Concentration Under Incomplete Observations: Synthetic Test Cases and Validation Benchmarks",
+      "summary": "Use 28 synthetic test cases to check how a calculation handles missing values and confirmed zeros.",
+      "category": "Validation dataset",
+      "page": "https://arketftracker.com/research/validation-benchmarks",
+      "date": "2026-12-20",
+      "date_kind": "publication",
+      "work_version": "1",
+      "original": "https://doi.org/10.6084/m9.figshare.35443813.v1",
+      "author": "Jeff",
+      "sources": [
+        "S024"
+      ]
+    },
+    {
+      "id": "R3",
+      "title": "ARKETFTRACKER ETF Research Methods",
+      "summary": "The seven fields in these 156 synthetic observations let you compare holdings across three fictional funds.",
+      "category": "Synthetic dataset",
+      "page": "https://arketftracker.com/research/synthetic-holdings",
+      "date": "2026",
+      "date_kind": "publication",
+      "work_version": "1.0",
+      "original": "https://huggingface.co/datasets/ARKETFTracker/arketftracker-etf-research-methods",
+      "author": "Jeff",
+      "sources": [
+        "S025"
+      ]
+    },
+    {
+      "id": "R4",
+      "title": "ETF Portfolio Research Lab",
+      "summary": "Change the fund selection to see how it affects the top five and top ten weights and the Herfindahl–Hirschman Index (HHI).",
+      "category": "Interactive tool",
+      "page": "https://arketftracker.com/research/portfolio-lab",
+      "date": "2026",
+      "date_kind": "publication",
+      "work_version": null,
+      "original": "https://huggingface.co/spaces/ARKETFTracker/arketftracker-etf-portfolio-research-lab",
+      "author": "Jeff",
+      "sources": [
+        "S026"
+      ]
+    },
+    {
+      "id": "R5",
+      "title": "ETF Portfolio Analysis and Cross-Fund Holdings",
+      "summary": "The Python notebook calculates portfolio weights, overlap and concentration from synthetic holdings.",
+      "category": "Notebook",
+      "page": "https://arketftracker.com/research/portfolio-notebook",
+      "date": "2026",
+      "date_kind": "publication",
+      "work_version": null,
+      "original": "https://www.kaggle.com/code/arketftracker/etf-portfolio-analysis-and-cross-fund-holdings",
+      "author": "Jeff",
+      "sources": [
+        "S027"
+      ]
+    },
+    {
+      "id": "R6",
+      "title": "ARKETFTRACKER ETF Research Methods Repository",
+      "summary": "Run the example code against the sample CSV and compare the output with the repository’s tests.",
+      "category": "Code",
+      "page": "https://arketftracker.com/research/methods-repository",
+      "date": "2026",
+      "date_kind": "publication",
+      "work_version": "1.0",
+      "original": "https://github.com/arketftracker/arketftracker-research",
+      "author": "Jeff",
+      "sources": [
+        "S028"
+      ]
+    }
+  ]
+}

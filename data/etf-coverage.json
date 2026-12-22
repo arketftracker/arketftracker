@@ -1,0 +1,94 @@
+{
+  "version": "2.0.0",
+  "verified": "2026-12-22",
+  "records": [
+    {
+      "id": "ARKK",
+      "page": "https://arketftracker.com/etfs/arkk",
+      "holdings": true,
+      "trades": true,
+      "combined": true,
+      "sources": [
+        "S002",
+        "S004"
+      ]
+    },
+    {
+      "id": "ARKW",
+      "page": "https://arketftracker.com/etfs/arkw",
+      "holdings": true,
+      "trades": true,
+      "combined": true,
+      "sources": [
+        "S014",
+        "S004"
+      ]
+    },
+    {
+      "id": "ARKG",
+      "page": "https://arketftracker.com/etfs/arkg",
+      "holdings": true,
+      "trades": true,
+      "combined": true,
+      "sources": [
+        "S007",
+        "S004"
+      ]
+    },
+    {
+      "id": "ARKQ",
+      "page": "https://arketftracker.com/etfs/arkq",
+      "holdings": true,
+      "trades": true,
+      "combined": true,
+      "sources": [
+        "S006",
+        "S004"
+      ]
+    },
+    {
+      "id": "ARKF",
+      "page": "https://arketftracker.com/etfs/arkf",
+      "holdings": true,
+      "trades": true,
+      "combined": true,
+      "sources": [
+        "S015",
+        "S004"
+      ]
+    },
+    {
+      "id": "ARKX",
+      "page": "https://arketftracker.com/etfs/arkx",
+      "holdings": true,
+      "trades": true,
+      "combined": true,
+      "sources": [
+        "S005",
+        "S004"
+      ]
+    },
+    {
+      "id": "PRNT",
+      "page": "https://arketftracker.com/etfs/prnt",
+      "holdings": true,
+      "trades": false,
+      "combined": false,
+      "sources": [
+        "S031",
+        "S004"
+      ]
+    },
+    {
+      "id": "IZRL",
+      "page": "https://arketftracker.com/etfs/izrl",
+      "holdings": true,
+      "trades": false,
+      "combined": false,
+      "sources": [
+        "S030",
+        "S004"
+      ]
+    }
+  ]
+}

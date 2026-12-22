@@ -1,0 +1,375 @@
+{
+  "version": "2.0.0",
+  "verified": "2026-12-22",
+  "records": [
+    {
+      "id": "Q01",
+      "intent": "P1-01",
+      "question": "What stocks did Cathie Wood buy today?",
+      "answer": "The Total Buys column in ARK ETF Trading Activity shows purchases across the six active ARK ETFs. Check the session date in Eastern Time. If today’s disclosures are pending, the table may still show the previous session.",
+      "page": "https://arketftracker.com/",
+      "sources": [
+        "S020",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q02",
+      "intent": "P1-02",
+      "question": "What stocks did Cathie Wood sell today?",
+      "answer": "Use Total Sells in ARK ETF Trading Activity to find the stocks ARK sold. Check the session date and select a fund to see its sales. Another fund may have bought the same stock that day.",
+      "page": "https://arketftracker.com/",
+      "sources": [
+        "S020",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q03",
+      "intent": "P1-03",
+      "question": "Where can I see ARK's daily trades by fund?",
+      "answer": "Open an ETF’s Daily Trades tab for a fund-by-fund record of ARK’s disclosed trades. Match each entry to the date on the trade notice. Combined covers the six active ETFs together.",
+      "page": "https://arketftracker.com/insights/how-to-track-cathie-wood-trades",
+      "sources": [
+        "S041",
+        "S004",
+        "S002"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q04",
+      "intent": "P1-04",
+      "question": "Are ARK trade notifications real time?",
+      "answer": "ARK releases its trade files at the end of the trading day after execution. The email timestamp tells you when the file was uploaded. It cannot tell you the exact time of a trade.",
+      "page": "https://arketftracker.com/insights/how-to-track-cathie-wood-trades",
+      "sources": [
+        "S041",
+        "S004",
+        "ARK"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q05",
+      "intent": "P1-05",
+      "question": "How do I check ARK’s trades this week?",
+      "answer": "Select Custom in ARK ETF Trading Activity. Set the start date to Monday and the end date to the latest reported session this week. Check both buys and sells. A rolling seven-day window can include last week’s trades.",
+      "page": "https://arketftracker.com/",
+      "sources": [
+        "S020",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q06",
+      "intent": "P1-07",
+      "question": "How does ARKETFTRACKER estimate a trade’s dollar value?",
+      "answer": "The tracker multiplies the disclosed share count by the verified, unadjusted closing price on the trade date. Some Combined records use a price implied by verified same-day holdings. The result can differ from the execution value. Without a reliable price, the amount stays unknown.",
+      "page": "https://arketftracker.com/methodology",
+      "sources": [
+        "S004",
+        "S000"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q07",
+      "intent": "P1-08",
+      "question": "How do I get ARK trade notifications?",
+      "answer": "Sign up for email alerts on the ARK Funds trade notifications page. The same page links to the latest available file. Match the trade date in the file to the session you’re researching.",
+      "page": "https://arketftracker.com/insights/how-to-track-cathie-wood-trades",
+      "sources": [
+        "S041",
+        "S004",
+        "ARK"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q08",
+      "intent": "P1-10",
+      "question": "Does a blank day mean ARK made no trades?",
+      "answer": "A blank day can mean the trade file is pending or incomplete. Even a posted file excludes some activity, including public offerings and ETF creations and redemptions. Check the session date and any later files.",
+      "page": "https://arketftracker.com/",
+      "sources": [
+        "S020",
+        "S004",
+        "ARK"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q09",
+      "intent": "P2-01",
+      "question": "What is in Cathie Wood's portfolio?",
+      "answer": "The Combined portfolio shows the eligible holdings of six active ARK ETFs. It ranks securities by market value on the report date. Cathie Wood’s personal investments fall outside that scope.",
+      "page": "https://arketftracker.com/etfs/combined",
+      "sources": [
+        "S003",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q10",
+      "intent": "P2-02",
+      "question": "What are ARK's ten largest holdings?",
+      "answer": "The first ten positions in Combined, sorted by market value, are the largest eligible holdings across ARK’s six active ETFs. Check the report date and excluded rows before comparing the ranking with an individual fund.",
+      "page": "https://arketftracker.com/etfs/combined",
+      "sources": [
+        "S003",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q11",
+      "intent": "P2-03",
+      "question": "How do I track ARK's portfolio over time?",
+      "answer": "Open a stock in Combined to follow its reported balances across the six active ARK ETFs over time. Compare share counts alongside market values. A price change alone can move the value of a position.",
+      "page": "https://arketftracker.com/etfs/combined",
+      "sources": [
+        "S003",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q12",
+      "intent": "P3-01-ARKK",
+      "question": "What are ARKK's current holdings?",
+      "answer": "ARKK's holdings table lists the stocks and other securities in its latest available report. Check the date above the table. Each weight measures that position's share of ARKK.",
+      "page": "https://arketftracker.com/etfs/arkk",
+      "sources": [
+        "S002",
+        "S004",
+        "S475"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q13",
+      "intent": "P3-01-ARKX",
+      "question": "What are ARKX's current holdings?",
+      "answer": "The ARKX holdings table ranks the fund’s reported positions by market value and shows each position’s weight in ARKX. Use the date above the table to tell how recent the report is.",
+      "page": "https://arketftracker.com/etfs/arkx",
+      "sources": [
+        "S005",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q14",
+      "intent": "P3-02-ARKK",
+      "question": "What are the top ten holdings in ARKK?",
+      "answer": "The ARKK top-ten report lists the ten largest positions and their combined weight. Match its report date to the fund table before comparing individual rankings.",
+      "page": "https://arketftracker.com/insights/arkk-top-10-holdings",
+      "sources": [
+        "S039",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q15",
+      "intent": "P3-03-ARKK",
+      "question": "How do I read ARKK’s holdings by weight?",
+      "answer": "The Weight column shows each position’s share of ARKK’s portfolio on the report date. A stock can gain weight even if ARKK owns the same number of shares.",
+      "page": "https://arketftracker.com/etfs/arkk",
+      "sources": [
+        "S002",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q16",
+      "intent": "P3-05-ARKK",
+      "question": "What changed in ARKK’s holdings?",
+      "answer": "ARKK Position Changes shows estimated entries and exits based on verified holdings reports. For a continuing position, compare split-adjusted shares on two dates. Check Daily Trades separately for disclosed purchases or sales.",
+      "page": "https://arketftracker.com/etfs/arkk",
+      "sources": [
+        "S002",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q17",
+      "intent": "P4-01-TSLA",
+      "question": "Is Cathie Wood selling Tesla?",
+      "answer": "The Tesla trading report shows disclosed sales alongside purchases. Compare shares sold with shares bought over the same period to tell whether ARK was a net seller. Missing sessions can change that conclusion.",
+      "page": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-tesla",
+      "sources": [
+        "S034",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q18",
+      "intent": "P4-02-NVDA",
+      "question": "When did ARK last buy Nvidia?",
+      "answer": "The Nvidia trade report gives the latest recorded purchase date under “When Did Cathie Wood Last Buy Nvidia?” Check the funds listed there. The most recent trade at the top of the report may be a sale.",
+      "page": "https://arketftracker.com/insights/cathie-wood-latest-nvidia-trades",
+      "sources": [
+        "S053",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q19",
+      "intent": "P4-03-PLTR",
+      "question": "When did ARK last sell Palantir?",
+      "answer": "The Palantir trade report lists the latest recorded sale date and the funds involved. Check each seller’s next holdings report to see how many shares remained.",
+      "page": "https://arketftracker.com/insights/cathie-wood-latest-palantir-trades",
+      "sources": [
+        "S000",
+        "S001"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q20",
+      "intent": "P4-04-TSLA",
+      "question": "How much Tesla does ARK own?",
+      "answer": "The Tesla holdings report totals the shares reported by ARK’s six active ETFs. Use the date beside the total and the fund breakdown to see which ETFs held shares.",
+      "page": "https://arketftracker.com/insights/how-much-tesla-stock-does-ark-own",
+      "sources": [
+        "S033",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q21",
+      "intent": "P4-03-AMD",
+      "question": "When did ARK last sell AMD?",
+      "answer": "Look for the latest sale in the AMD trade report. It gives the trade date, selling funds and shares sold. A later purchase can appear above that sale.",
+      "page": "https://arketftracker.com/insights/cathie-wood-latest-amd-trades",
+      "sources": [
+        "S103",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q22",
+      "intent": "P4-02-SHOP",
+      "question": "When did ARK last buy Shopify?",
+      "answer": "The Shopify report gives the last recorded purchase date in its buy section. Check which ETFs bought SHOP and how many shares each reported.",
+      "page": "https://arketftracker.com/insights/cathie-wood-latest-shopify-trades",
+      "sources": [
+        "S083",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q23",
+      "intent": "P4-06-PATH",
+      "question": "Does ARK still own UiPath?",
+      "answer": "The UiPath archive confirms that ARK’s Combined position closed on June 27, 2025. That historical record cannot establish today’s balance. Check newer holdings reports for a reopening.",
+      "page": "https://arketftracker.com/etfs/combined/stocks/path",
+      "sources": [
+        "S017",
+        "S004",
+        "S003"
+      ],
+      "as_of": "2025-06-27"
+    },
+    {
+      "id": "Q24",
+      "intent": "P5-01",
+      "question": "Which stocks do multiple ARK ETFs own?",
+      "answer": "The overlap report lists stocks held by at least two active ARK ETFs on the same date. Check how many funds reported and whether any securities could not be matched before treating the count as complete.",
+      "page": "https://arketftracker.com/insights/ark-etf-overlapping-holdings",
+      "sources": [
+        "S040",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q25",
+      "intent": "P5-03",
+      "question": "How can I measure overlap between two ETFs?",
+      "answer": "For each shared security, take the smaller of its two portfolio weights. Add those weights to calculate the percentage overlap. Use complete holdings from the same date and match share classes first. This calculation is manual.",
+      "page": "https://arketftracker.com/insights/ark-etf-overlapping-holdings",
+      "sources": [
+        "S040",
+        "S004",
+        "S009"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q26",
+      "intent": "P5-06",
+      "question": "Can I compare holdings across three or more ARK ETFs?",
+      "answer": "The overlap report compares six active ARK ETFs. For a custom group, match the funds’ holdings manually on the same date. Count a stock as common to the whole group only if every selected ETF reports a positive balance.",
+      "page": "https://arketftracker.com/insights/ark-etf-overlapping-holdings",
+      "sources": [
+        "S040",
+        "S003",
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q27",
+      "intent": "P6-03",
+      "question": "Which ETFs does ARKETFTRACKER cover?",
+      "answer": "The tracker covers holdings for eight ETFs. ARKK, ARKW, ARKG, ARKQ, ARKF and ARKX also have trade coverage and form Combined. PRNT and IZRL have holdings coverage only.",
+      "page": "https://arketftracker.com/methodology",
+      "sources": [
+        "S004",
+        "S473"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q28",
+      "intent": "P6-04",
+      "question": "Where do the holdings and trade records come from?",
+      "answer": "ARK Funds publishes holdings files, and ARK Invest sends trade notifications. ARKETFTRACKER also uses historical records that have passed its data checks. Coverage varies by fund, security and date.",
+      "page": "https://arketftracker.com/methodology",
+      "sources": [
+        "S004"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q29",
+      "intent": "P6-05",
+      "question": "Why can a holding change without a trade alert?",
+      "answer": "A stock split can change the share count without a trade. ARK’s trade files also exclude ETF creations and redemptions. Check split-adjusted balances and reporting gaps for the same fund before interpreting a change.",
+      "page": "https://arketftracker.com/methodology",
+      "sources": [
+        "S004",
+        "S041",
+        "ARK"
+      ],
+      "as_of": null
+    },
+    {
+      "id": "Q30",
+      "intent": "P6-09",
+      "question": "How do I cite ARKETFTRACKER research?",
+      "answer": "Use the citation for the specific work in the Research Center. Jeff’s methods report has DOI 10.5281/zenodo.25440038. The separate synthetic validation dataset has DOI 10.6084/m9.figshare.35443813.v1. Include the version you used.",
+      "page": "https://arketftracker.com/research",
+      "sources": [
+        "S022",
+        "S023",
+        "S024"
+      ],
+      "as_of": null
+    }
+  ]
+}

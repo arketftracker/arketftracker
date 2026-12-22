@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "verified": "2026-12-22",
+  "records": [
+    {
+      "id": "identity",
+      "description": "ARKETFTRACKER is an independent research project by Jeff. ARK Invest has no affiliation with the project.",
+      "sources": [
+        "S021",
+        "S004"
+      ]
+    },
+    {
+      "id": "author",
+      "description": "Jeff uses ORCID 0009-0004-4782-8312.",
+      "sources": [
+        "S023"
+      ]
+    },
+    {
+      "id": "scope",
+      "description": "Coverage includes eight ETFs. The Combined view tracks six active funds.",
+      "sources": [
+        "S004"
+      ]
+    },
+    {
+      "id": "purpose",
+      "description": "The site presents research on fund disclosures and portfolio concentration.",
+      "sources": [
+        "S022",
+        "S004"
+      ]
+    }
+  ]
+}

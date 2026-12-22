@@ -1,0 +1,73 @@
+{
+  "version": "2.0.0",
+  "verified": "2026-12-22",
+  "records": [
+    {
+      "id": "observation",
+      "description": "A dated holdings snapshot describes a reported balance. Coverage varies by security and date.",
+      "sources": [
+        "S004"
+      ]
+    },
+    {
+      "id": "disclosure",
+      "description": "A trade notification identifies a reported transaction. The trade date may differ from a holdings date.",
+      "sources": [
+        "S000",
+        "S004"
+      ]
+    },
+    {
+      "id": "estimate",
+      "description": "Multiply disclosed shares by a verified unadjusted close. Eligible records may use a verified price implied by same-day holdings. Actual execution prices can differ.",
+      "sources": [
+        "S000",
+        "S004"
+      ]
+    },
+    {
+      "id": "change",
+      "description": "Compare split-adjusted quantities on comparable dates. A change alone cannot establish a trade.",
+      "sources": [
+        "S004"
+      ]
+    },
+    {
+      "id": "weight",
+      "description": "Divide the pooled market value of a security by the market value of all included positions. Flag exclusions.",
+      "sources": [
+        "S003",
+        "S004"
+      ]
+    },
+    {
+      "id": "missing",
+      "description": "A missing report leaves the balance unknown. The last confirmed holding and the first confirmed zero can narrow the exit to an interval.",
+      "sources": [
+        "S004"
+      ]
+    },
+    {
+      "id": "zero",
+      "description": "A confirmed zero contributes zero to a total. An unknown eligible valuation prevents a complete pooled calculation.",
+      "sources": [
+        "S024",
+        "S026"
+      ]
+    },
+    {
+      "id": "synthetic",
+      "description": "The 156 observations in the methods dataset describe fictional securities and funds in demo units.",
+      "sources": [
+        "S025"
+      ]
+    },
+    {
+      "id": "window",
+      "description": "The default ETF Daily Trades window spans 30 calendar days in Eastern Time, including the selected end date. The homepage has separate date controls.",
+      "sources": [
+        "S004"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4299 @@
+{
+  "version": "2.0.0",
+  "verified": "2026-12-22",
+  "records": [
+    {
+      "id": "S000",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-palantir-trades",
+      "label": "Cathie Wood's Latest Palantir Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S001",
+      "url": "https://arketftracker.com/insights/how-much-palantir-stock-does-ark-own",
+      "label": "How Much Palantir Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S002",
+      "url": "https://arketftracker.com/etfs/arkk",
+      "label": "ARKK Holdings – ARK Innovation ETF",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S003",
+      "url": "https://arketftracker.com/etfs/combined",
+      "label": "Cathie Wood Stock Holdings – Combined ARK ETF Portfolio",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S004",
+      "url": "https://arketftracker.com/methodology",
+      "label": "Data Sources & Methodology",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S005",
+      "url": "https://arketftracker.com/etfs/arkx",
+      "label": "ARKX Holdings – ARK Space & Defense Innovation ETF",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S006",
+      "url": "https://arketftracker.com/etfs/arkq",
+      "label": "ARKQ Holdings – ARK Autonomous Technology & Robotics ETF",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S007",
+      "url": "https://arketftracker.com/etfs/arkg",
+      "label": "ARKG Holdings – ARK Genomic Revolution ETF",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S008",
+      "url": "https://arketftracker.com/etfs/combined/stocks/amd",
+      "label": "AMD Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S009",
+      "url": "https://arketftracker.com/etfs/combined/stocks/nvda",
+      "label": "NVIDIA (NVDA) Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S010",
+      "url": "https://arketftracker.com/etfs/combined/stocks/shop",
+      "label": "Shopify (SHOP) Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S011",
+      "url": "https://arketftracker.com/etfs/combined/stocks/hood",
+      "label": "ROBINHOOD MARKETS INC - A (HOOD) Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S012",
+      "url": "https://arketftracker.com/etfs/combined/stocks/tsla",
+      "label": "Tesla (TSLA) Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S013",
+      "url": "https://arketftracker.com/etfs/combined/stocks/nflx",
+      "label": "Netflix (NFLX) Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S014",
+      "url": "https://arketftracker.com/etfs/arkw",
+      "label": "ARKW Holdings – ARK Next Generation Technology ETF",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S015",
+      "url": "https://arketftracker.com/etfs/arkf",
+      "label": "ARKF Holdings – ARK Blockchain & Fintech Innovation ETF",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S016",
+      "url": "https://arketftracker.com/etfs/combined/stocks/spcx",
+      "label": "SpaceX (SPCX) Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S017",
+      "url": "https://arketftracker.com/etfs/combined/stocks/path",
+      "label": "UIPATH INC - CLASS A (PATH) Historical Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S018",
+      "url": "https://arketftracker.com/etfs/combined/stocks/achr",
+      "label": "Archer Aviation (ACHR) Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S019",
+      "url": "https://arketftracker.com/insights",
+      "label": "ARK Insights: Cathie Wood's Stock Holdings & Trades",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S020",
+      "url": "https://arketftracker.com/",
+      "label": "ARK Invest Daily Stock Trades & ETF Holdings",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S021",
+      "url": "https://arketftracker.com/about",
+      "label": "Why I Built ARKETFTRACKER",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S022",
+      "url": "https://arketftracker.com/research",
+      "label": "ARK ETF Research & Publications",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-03-22"
+    },
+    {
+      "id": "S023",
+      "url": "https://arketftracker.com/research/methods-report",
+      "label": "Reading ARK Invest ETF Disclosures: A Guide to Data Quality and Portfolio Concentration",
+      "kind": "research",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-03-22"
+    },
+    {
+      "id": "S024",
+      "url": "https://arketftracker.com/research/validation-benchmarks",
+      "label": "ETF Concentration Under Incomplete Observations: Synthetic Test Cases and Validation Benchmarks",
+      "kind": "research",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-03-22"
+    },
+    {
+      "id": "S025",
+      "url": "https://arketftracker.com/research/synthetic-holdings",
+      "label": "ARKETFTRACKER ETF Research Methods",
+      "kind": "research",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-03-22"
+    },
+    {
+      "id": "S026",
+      "url": "https://arketftracker.com/research/portfolio-lab",
+      "label": "ETF Portfolio Research Lab",
+      "kind": "research",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-03-22"
+    },
+    {
+      "id": "S027",
+      "url": "https://arketftracker.com/research/portfolio-notebook",
+      "label": "ETF Portfolio Analysis and Cross-Fund Holdings",
+      "kind": "research",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-03-22"
+    },
+    {
+      "id": "S028",
+      "url": "https://arketftracker.com/research/methods-repository",
+      "label": "ARKETFTRACKER ETF Research Methods Repository",
+      "kind": "research",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-03-22"
+    },
+    {
+      "id": "S029",
+      "url": "https://arketftracker.com/etfs/arkk/stocks/tsla",
+      "label": "Tesla (TSLA) Stock Holdings in Cathie Wood's ARKK",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S030",
+      "url": "https://arketftracker.com/etfs/izrl",
+      "label": "IZRL Holdings – ARK Israel Innovative Technology ETF",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S031",
+      "url": "https://arketftracker.com/etfs/prnt",
+      "label": "PRNT Holdings – The 3D Printing ETF",
+      "kind": "product",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S032",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-tesla-trades",
+      "label": "Cathie Wood's Latest Tesla Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S033",
+      "url": "https://arketftracker.com/insights/how-much-tesla-stock-does-ark-own",
+      "label": "How Much Tesla Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S034",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-tesla",
+      "label": "Is Cathie Wood Buying or Selling Tesla?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S035",
+      "url": "https://arketftracker.com/insights/cathie-wood-tesla-position-history",
+      "label": "Cathie Wood's Tesla Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S036",
+      "url": "https://arketftracker.com/insights/ark-new-stock-positions",
+      "label": "ARK's Latest New Stock Positions",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S037",
+      "url": "https://arketftracker.com/insights/ark-sold-out-positions",
+      "label": "ARK's Latest Closed Stock Positions",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S038",
+      "url": "https://arketftracker.com/insights/ark-bought-back-stocks",
+      "label": "ARK's Latest Reopened Stock Positions",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S039",
+      "url": "https://arketftracker.com/insights/arkk-top-10-holdings",
+      "label": "ARKK's Top 10 Holdings",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S040",
+      "url": "https://arketftracker.com/insights/ark-etf-overlapping-holdings",
+      "label": "ARK ETF Overlapping Holdings",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S041",
+      "url": "https://arketftracker.com/insights/how-to-track-cathie-wood-trades",
+      "label": "How to Track Cathie Wood's Stock Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S042",
+      "url": "https://arketftracker.com/insights/how-to-track-ark-etf-holdings",
+      "label": "How to Track ARK ETF Holdings",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S043",
+      "url": "https://arketftracker.com/insights/best-ark-etf-trackers",
+      "label": "Best ARK ETF Trackers & Alternatives",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S044",
+      "url": "https://arketftracker.com/insights/arkw-top-10-holdings",
+      "label": "ARKW's Top 10 Holdings",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S045",
+      "url": "https://arketftracker.com/insights/arkg-top-10-holdings",
+      "label": "ARKG's Top 10 Holdings",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S046",
+      "url": "https://arketftracker.com/insights/arkq-top-10-holdings",
+      "label": "ARKQ's Top 10 Holdings",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S047",
+      "url": "https://arketftracker.com/insights/arkf-top-10-holdings",
+      "label": "ARKF's Top 10 Holdings",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S048",
+      "url": "https://arketftracker.com/insights/arkx-top-10-holdings",
+      "label": "ARKX's Top 10 Holdings",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S049",
+      "url": "https://arketftracker.com/insights/teslas-role-in-cathie-woods-portfolio",
+      "label": "Tesla's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S050",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-palantir",
+      "label": "Is Cathie Wood Buying or Selling Palantir?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S051",
+      "url": "https://arketftracker.com/insights/cathie-wood-palantir-position-history",
+      "label": "Cathie Wood's Palantir Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S052",
+      "url": "https://arketftracker.com/insights/palantir-ark-portfolio-analysis",
+      "label": "Palantir's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S053",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-nvidia-trades",
+      "label": "Cathie Wood's Latest Nvidia Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S054",
+      "url": "https://arketftracker.com/insights/how-much-nvidia-stock-does-ark-own",
+      "label": "How Much Nvidia Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S055",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-nvidia",
+      "label": "Is Cathie Wood Buying or Selling Nvidia?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S056",
+      "url": "https://arketftracker.com/insights/cathie-wood-nvidia-position-history",
+      "label": "Cathie Wood's Nvidia Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S057",
+      "url": "https://arketftracker.com/insights/nvidia-ark-portfolio-analysis",
+      "label": "Nvidia's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S058",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-coinbase-trades",
+      "label": "Cathie Wood's Latest Coinbase Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S059",
+      "url": "https://arketftracker.com/insights/how-much-coinbase-stock-does-ark-own",
+      "label": "How Much Coinbase Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S060",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-coinbase",
+      "label": "Is Cathie Wood Buying or Selling Coinbase?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S061",
+      "url": "https://arketftracker.com/insights/cathie-wood-coinbase-position-history",
+      "label": "Cathie Wood's Coinbase Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S062",
+      "url": "https://arketftracker.com/insights/coinbase-ark-portfolio-analysis",
+      "label": "Coinbase's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S063",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-robinhood-trades",
+      "label": "Cathie Wood's Latest Robinhood Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S064",
+      "url": "https://arketftracker.com/insights/how-much-robinhood-stock-does-ark-own",
+      "label": "How Much Robinhood Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S065",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-robinhood",
+      "label": "Is Cathie Wood Buying or Selling Robinhood?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S066",
+      "url": "https://arketftracker.com/insights/cathie-wood-robinhood-position-history",
+      "label": "Cathie Wood's Robinhood Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S067",
+      "url": "https://arketftracker.com/insights/robinhood-ark-portfolio-analysis",
+      "label": "Robinhood's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S068",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-tempus-ai-trades",
+      "label": "Cathie Wood's Latest Tempus AI Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S069",
+      "url": "https://arketftracker.com/insights/how-much-tempus-ai-stock-does-ark-own",
+      "label": "How Much Tempus AI Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S070",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-tempus-ai",
+      "label": "Is Cathie Wood Buying or Selling Tempus AI?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S071",
+      "url": "https://arketftracker.com/insights/cathie-wood-tempus-ai-position-history",
+      "label": "Cathie Wood's Tempus AI Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S072",
+      "url": "https://arketftracker.com/insights/tempus-ai-ark-portfolio-analysis",
+      "label": "Tempus AI's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S073",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-amazon-trades",
+      "label": "Cathie Wood's Latest Amazon Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S074",
+      "url": "https://arketftracker.com/insights/how-much-amazon-stock-does-ark-own",
+      "label": "How Much Amazon Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S075",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-amazon",
+      "label": "Is Cathie Wood Buying or Selling Amazon?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S076",
+      "url": "https://arketftracker.com/insights/cathie-wood-amazon-position-history",
+      "label": "Cathie Wood's Amazon Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S077",
+      "url": "https://arketftracker.com/insights/amazon-ark-portfolio-analysis",
+      "label": "Amazon's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S078",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-twist-bioscience-trades",
+      "label": "Cathie Wood's Latest Twist Bioscience Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S079",
+      "url": "https://arketftracker.com/insights/how-much-twist-bioscience-stock-does-ark-own",
+      "label": "How Much Twist Bioscience Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S080",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-twist-bioscience",
+      "label": "Is Cathie Wood Buying or Selling Twist Bioscience?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S081",
+      "url": "https://arketftracker.com/insights/cathie-wood-twist-bioscience-position-history",
+      "label": "Cathie Wood's Twist Bioscience Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S082",
+      "url": "https://arketftracker.com/insights/twist-bioscience-ark-portfolio-analysis",
+      "label": "Twist Bioscience's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S083",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-shopify-trades",
+      "label": "Cathie Wood's Latest Shopify Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S084",
+      "url": "https://arketftracker.com/insights/how-much-shopify-stock-does-ark-own",
+      "label": "How Much Shopify Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S085",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-shopify",
+      "label": "Is Cathie Wood Buying or Selling Shopify?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S086",
+      "url": "https://arketftracker.com/insights/cathie-wood-shopify-position-history",
+      "label": "Cathie Wood's Shopify Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S087",
+      "url": "https://arketftracker.com/insights/shopify-ark-portfolio-analysis",
+      "label": "Shopify's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S088",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-block-trades",
+      "label": "Cathie Wood's Latest Block Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S089",
+      "url": "https://arketftracker.com/insights/how-much-block-stock-does-ark-own",
+      "label": "How Much Block Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S090",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-block",
+      "label": "Is Cathie Wood Buying or Selling Block?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S091",
+      "url": "https://arketftracker.com/insights/cathie-wood-block-position-history",
+      "label": "Cathie Wood's Block Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S092",
+      "url": "https://arketftracker.com/insights/block-ark-portfolio-analysis",
+      "label": "Block's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S093",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-circle-trades",
+      "label": "Cathie Wood's Latest Circle Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S094",
+      "url": "https://arketftracker.com/insights/how-much-circle-stock-does-ark-own",
+      "label": "How Much Circle Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S095",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-circle",
+      "label": "Is Cathie Wood Buying or Selling Circle?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S096",
+      "url": "https://arketftracker.com/insights/cathie-wood-circle-position-history",
+      "label": "Cathie Wood's Circle Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S097",
+      "url": "https://arketftracker.com/insights/circle-ark-portfolio-analysis",
+      "label": "Circle's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S098",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-10x-genomics-trades",
+      "label": "Cathie Wood's Latest 10x Genomics Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S099",
+      "url": "https://arketftracker.com/insights/how-much-10x-genomics-stock-does-ark-own",
+      "label": "How Much 10x Genomics Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S100",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-10x-genomics",
+      "label": "Is Cathie Wood Buying or Selling 10x Genomics?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S101",
+      "url": "https://arketftracker.com/insights/cathie-wood-10x-genomics-position-history",
+      "label": "Cathie Wood's 10x Genomics Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S102",
+      "url": "https://arketftracker.com/insights/10x-genomics-ark-portfolio-analysis",
+      "label": "10x Genomics's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S103",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-amd-trades",
+      "label": "Cathie Wood's Latest AMD Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S104",
+      "url": "https://arketftracker.com/insights/how-much-amd-stock-does-ark-own",
+      "label": "How Much AMD Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S105",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-amd",
+      "label": "Is Cathie Wood Buying or Selling AMD?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S106",
+      "url": "https://arketftracker.com/insights/cathie-wood-amd-position-history",
+      "label": "Cathie Wood's AMD Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S107",
+      "url": "https://arketftracker.com/insights/amd-ark-portfolio-analysis",
+      "label": "AMD's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S108",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-meta-trades",
+      "label": "Cathie Wood's Latest Meta Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S109",
+      "url": "https://arketftracker.com/insights/how-much-meta-stock-does-ark-own",
+      "label": "How Much Meta Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S110",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-meta",
+      "label": "Is Cathie Wood Buying or Selling Meta?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S111",
+      "url": "https://arketftracker.com/insights/cathie-wood-meta-position-history",
+      "label": "Cathie Wood's Meta Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S112",
+      "url": "https://arketftracker.com/insights/meta-ark-portfolio-analysis",
+      "label": "Meta's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S113",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-crispr-therapeutics-trades",
+      "label": "Cathie Wood's Latest CRISPR Therapeutics Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S114",
+      "url": "https://arketftracker.com/insights/how-much-crispr-therapeutics-stock-does-ark-own",
+      "label": "How Much CRISPR Therapeutics Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S115",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-crispr-therapeutics",
+      "label": "Is Cathie Wood Buying or Selling CRISPR Therapeutics?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S116",
+      "url": "https://arketftracker.com/insights/cathie-wood-crispr-therapeutics-position-history",
+      "label": "Cathie Wood's CRISPR Therapeutics Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S117",
+      "url": "https://arketftracker.com/insights/crispr-therapeutics-ark-portfolio-analysis",
+      "label": "CRISPR Therapeutics's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S118",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-cerebras-trades",
+      "label": "Cathie Wood's Latest Cerebras Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S119",
+      "url": "https://arketftracker.com/insights/how-much-cerebras-stock-does-ark-own",
+      "label": "How Much Cerebras Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S120",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-cerebras",
+      "label": "Is Cathie Wood Buying or Selling Cerebras?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S121",
+      "url": "https://arketftracker.com/insights/cathie-wood-cerebras-position-history",
+      "label": "Cathie Wood's Cerebras Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S122",
+      "url": "https://arketftracker.com/insights/cerebras-ark-portfolio-analysis",
+      "label": "Cerebras's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S123",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-alphabet-trades",
+      "label": "Cathie Wood's Latest Alphabet Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S124",
+      "url": "https://arketftracker.com/insights/how-much-alphabet-stock-does-ark-own",
+      "label": "How Much Alphabet Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S125",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-alphabet",
+      "label": "Is Cathie Wood Buying or Selling Alphabet?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S126",
+      "url": "https://arketftracker.com/insights/cathie-wood-alphabet-position-history",
+      "label": "Cathie Wood's Alphabet Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S127",
+      "url": "https://arketftracker.com/insights/alphabet-ark-portfolio-analysis",
+      "label": "Alphabet's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S128",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-rocket-lab-trades",
+      "label": "Cathie Wood's Latest Rocket Lab Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S129",
+      "url": "https://arketftracker.com/insights/how-much-rocket-lab-stock-does-ark-own",
+      "label": "How Much Rocket Lab Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S130",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-rocket-lab",
+      "label": "Is Cathie Wood Buying or Selling Rocket Lab?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S131",
+      "url": "https://arketftracker.com/insights/cathie-wood-rocket-lab-position-history",
+      "label": "Cathie Wood's Rocket Lab Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S132",
+      "url": "https://arketftracker.com/insights/rocket-lab-ark-portfolio-analysis",
+      "label": "Rocket Lab's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S133",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-coreweave-trades",
+      "label": "Cathie Wood's Latest CoreWeave Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S134",
+      "url": "https://arketftracker.com/insights/how-much-coreweave-stock-does-ark-own",
+      "label": "How Much CoreWeave Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S135",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-coreweave",
+      "label": "Is Cathie Wood Buying or Selling CoreWeave?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S136",
+      "url": "https://arketftracker.com/insights/cathie-wood-coreweave-position-history",
+      "label": "Cathie Wood's CoreWeave Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S137",
+      "url": "https://arketftracker.com/insights/coreweave-ark-portfolio-analysis",
+      "label": "CoreWeave's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S138",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-intellia-therapeutics-trades",
+      "label": "Cathie Wood's Latest Intellia Therapeutics Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S139",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-intellia-therapeutics",
+      "label": "Is Cathie Wood Buying or Selling Intellia Therapeutics?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S140",
+      "url": "https://arketftracker.com/insights/cathie-wood-intellia-therapeutics-position-history",
+      "label": "Cathie Wood's Intellia Therapeutics Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S141",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-beam-therapeutics-trades",
+      "label": "Cathie Wood's Latest Beam Therapeutics Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S142",
+      "url": "https://arketftracker.com/insights/how-much-beam-therapeutics-stock-does-ark-own",
+      "label": "How Much Beam Therapeutics Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S143",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-beam-therapeutics",
+      "label": "Is Cathie Wood Buying or Selling Beam Therapeutics?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S144",
+      "url": "https://arketftracker.com/insights/cathie-wood-beam-therapeutics-position-history",
+      "label": "Cathie Wood's Beam Therapeutics Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S145",
+      "url": "https://arketftracker.com/insights/beam-therapeutics-ark-portfolio-analysis",
+      "label": "Beam Therapeutics's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S146",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-kratos-trades",
+      "label": "Cathie Wood's Latest Kratos Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S147",
+      "url": "https://arketftracker.com/insights/how-much-kratos-stock-does-ark-own",
+      "label": "How Much Kratos Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S148",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-kratos",
+      "label": "Is Cathie Wood Buying or Selling Kratos?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S149",
+      "url": "https://arketftracker.com/insights/cathie-wood-kratos-position-history",
+      "label": "Cathie Wood's Kratos Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S150",
+      "url": "https://arketftracker.com/insights/kratos-ark-portfolio-analysis",
+      "label": "Kratos's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S151",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-natera-trades",
+      "label": "Cathie Wood's Latest Natera Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S152",
+      "url": "https://arketftracker.com/insights/how-much-natera-stock-does-ark-own",
+      "label": "How Much Natera Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S153",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-natera",
+      "label": "Is Cathie Wood Buying or Selling Natera?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S154",
+      "url": "https://arketftracker.com/insights/cathie-wood-natera-position-history",
+      "label": "Cathie Wood's Natera Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S155",
+      "url": "https://arketftracker.com/insights/natera-ark-portfolio-analysis",
+      "label": "Natera's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S156",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-tsmc-trades",
+      "label": "Cathie Wood's Latest TSMC Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S157",
+      "url": "https://arketftracker.com/insights/how-much-tsmc-stock-does-ark-own",
+      "label": "How Much TSMC Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S158",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-tsmc",
+      "label": "Is Cathie Wood Buying or Selling TSMC?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S159",
+      "url": "https://arketftracker.com/insights/cathie-wood-tsmc-position-history",
+      "label": "Cathie Wood's TSMC Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S160",
+      "url": "https://arketftracker.com/insights/tsmc-ark-portfolio-analysis",
+      "label": "TSMC's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S161",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-archer-aviation-trades",
+      "label": "Cathie Wood's Latest Archer Aviation Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S162",
+      "url": "https://arketftracker.com/insights/how-much-archer-aviation-stock-does-ark-own",
+      "label": "How Much Archer Aviation Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S163",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-archer-aviation",
+      "label": "Is Cathie Wood Buying or Selling Archer Aviation?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S164",
+      "url": "https://arketftracker.com/insights/cathie-wood-archer-aviation-position-history",
+      "label": "Cathie Wood's Archer Aviation Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S165",
+      "url": "https://arketftracker.com/insights/archer-aviation-ark-portfolio-analysis",
+      "label": "Archer Aviation's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S166",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-cloudflare-trades",
+      "label": "Cathie Wood's Latest Cloudflare Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S167",
+      "url": "https://arketftracker.com/insights/how-much-cloudflare-stock-does-ark-own",
+      "label": "How Much Cloudflare Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S168",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-cloudflare",
+      "label": "Is Cathie Wood Buying or Selling Cloudflare?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S169",
+      "url": "https://arketftracker.com/insights/cathie-wood-cloudflare-position-history",
+      "label": "Cathie Wood's Cloudflare Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S170",
+      "url": "https://arketftracker.com/insights/cloudflare-ark-portfolio-analysis",
+      "label": "Cloudflare's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S171",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-recursion-pharmaceuticals-trades",
+      "label": "Cathie Wood's Latest Recursion Pharmaceuticals Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S172",
+      "url": "https://arketftracker.com/insights/how-much-recursion-pharmaceuticals-stock-does-ark-own",
+      "label": "How Much Recursion Pharmaceuticals Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S173",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-recursion-pharmaceuticals",
+      "label": "Is Cathie Wood Buying or Selling Recursion Pharmaceuticals?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S174",
+      "url": "https://arketftracker.com/insights/cathie-wood-recursion-pharmaceuticals-position-history",
+      "label": "Cathie Wood's Recursion Pharmaceuticals Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S175",
+      "url": "https://arketftracker.com/insights/recursion-pharmaceuticals-ark-portfolio-analysis",
+      "label": "Recursion Pharmaceuticals's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S176",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-veracyte-trades",
+      "label": "Cathie Wood's Latest Veracyte Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S177",
+      "url": "https://arketftracker.com/insights/how-much-veracyte-stock-does-ark-own",
+      "label": "How Much Veracyte Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S178",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-veracyte",
+      "label": "Is Cathie Wood Buying or Selling Veracyte?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S179",
+      "url": "https://arketftracker.com/insights/cathie-wood-veracyte-position-history",
+      "label": "Cathie Wood's Veracyte Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S180",
+      "url": "https://arketftracker.com/insights/veracyte-ark-portfolio-analysis",
+      "label": "Veracyte's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S181",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-l3harris-trades",
+      "label": "Cathie Wood's Latest L3Harris Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S182",
+      "url": "https://arketftracker.com/insights/how-much-l3harris-stock-does-ark-own",
+      "label": "How Much L3Harris Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S183",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-l3harris",
+      "label": "Is Cathie Wood Buying or Selling L3Harris?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S184",
+      "url": "https://arketftracker.com/insights/cathie-wood-l3harris-position-history",
+      "label": "Cathie Wood's L3Harris Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S185",
+      "url": "https://arketftracker.com/insights/l3harris-ark-portfolio-analysis",
+      "label": "L3Harris's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S186",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-bwx-technologies-trades",
+      "label": "Cathie Wood's Latest BWX Technologies Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S187",
+      "url": "https://arketftracker.com/insights/how-much-bwx-technologies-stock-does-ark-own",
+      "label": "How Much BWX Technologies Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S188",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-bwx-technologies",
+      "label": "Is Cathie Wood Buying or Selling BWX Technologies?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S189",
+      "url": "https://arketftracker.com/insights/cathie-wood-bwx-technologies-position-history",
+      "label": "Cathie Wood's BWX Technologies Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S190",
+      "url": "https://arketftracker.com/insights/bwx-technologies-ark-portfolio-analysis",
+      "label": "BWX Technologies's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S191",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-genedx-trades",
+      "label": "Cathie Wood's Latest GeneDx Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S192",
+      "url": "https://arketftracker.com/insights/how-much-genedx-stock-does-ark-own",
+      "label": "How Much GeneDx Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S193",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-genedx",
+      "label": "Is Cathie Wood Buying or Selling GeneDx?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S194",
+      "url": "https://arketftracker.com/insights/cathie-wood-genedx-position-history",
+      "label": "Cathie Wood's GeneDx Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S195",
+      "url": "https://arketftracker.com/insights/genedx-ark-portfolio-analysis",
+      "label": "GeneDx's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S196",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-bitmine-trades",
+      "label": "Cathie Wood's Latest BitMine Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S197",
+      "url": "https://arketftracker.com/insights/how-much-bitmine-stock-does-ark-own",
+      "label": "How Much BitMine Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S198",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-bitmine",
+      "label": "Is Cathie Wood Buying or Selling BitMine?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S199",
+      "url": "https://arketftracker.com/insights/cathie-wood-bitmine-position-history",
+      "label": "Cathie Wood's BitMine Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S200",
+      "url": "https://arketftracker.com/insights/bitmine-ark-portfolio-analysis",
+      "label": "BitMine's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S201",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-aerovironment-trades",
+      "label": "Cathie Wood's Latest AeroVironment Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S202",
+      "url": "https://arketftracker.com/insights/how-much-aerovironment-stock-does-ark-own",
+      "label": "How Much AeroVironment Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S203",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-aerovironment",
+      "label": "Is Cathie Wood Buying or Selling AeroVironment?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S204",
+      "url": "https://arketftracker.com/insights/cathie-wood-aerovironment-position-history",
+      "label": "Cathie Wood's AeroVironment Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S205",
+      "url": "https://arketftracker.com/insights/aerovironment-ark-portfolio-analysis",
+      "label": "AeroVironment's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S206",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-deere-trades",
+      "label": "Cathie Wood's Latest Deere Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S207",
+      "url": "https://arketftracker.com/insights/how-much-deere-stock-does-ark-own",
+      "label": "How Much Deere Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S208",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-deere",
+      "label": "Is Cathie Wood Buying or Selling Deere?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S209",
+      "url": "https://arketftracker.com/insights/cathie-wood-deere-position-history",
+      "label": "Cathie Wood's Deere Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S210",
+      "url": "https://arketftracker.com/insights/deere-ark-portfolio-analysis",
+      "label": "Deere's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S211",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-teradyne-trades",
+      "label": "Cathie Wood's Latest Teradyne Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S212",
+      "url": "https://arketftracker.com/insights/how-much-teradyne-stock-does-ark-own",
+      "label": "How Much Teradyne Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S213",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-teradyne",
+      "label": "Is Cathie Wood Buying or Selling Teradyne?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S214",
+      "url": "https://arketftracker.com/insights/cathie-wood-teradyne-position-history",
+      "label": "Cathie Wood's Teradyne Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S215",
+      "url": "https://arketftracker.com/insights/teradyne-ark-portfolio-analysis",
+      "label": "Teradyne's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S216",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-x-energy-trades",
+      "label": "Cathie Wood's Latest X-energy Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S217",
+      "url": "https://arketftracker.com/insights/how-much-x-energy-stock-does-ark-own",
+      "label": "How Much X-energy Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S218",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-x-energy",
+      "label": "Is Cathie Wood Buying or Selling X-energy?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S219",
+      "url": "https://arketftracker.com/insights/cathie-wood-x-energy-position-history",
+      "label": "Cathie Wood's X-energy Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S220",
+      "url": "https://arketftracker.com/insights/x-energy-ark-portfolio-analysis",
+      "label": "X-energy's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S221",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-doordash-trades",
+      "label": "Cathie Wood's Latest DoorDash Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S222",
+      "url": "https://arketftracker.com/insights/how-much-doordash-stock-does-ark-own",
+      "label": "How Much DoorDash Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S223",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-doordash",
+      "label": "Is Cathie Wood Buying or Selling DoorDash?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S224",
+      "url": "https://arketftracker.com/insights/cathie-wood-doordash-position-history",
+      "label": "Cathie Wood's DoorDash Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S225",
+      "url": "https://arketftracker.com/insights/doordash-ark-portfolio-analysis",
+      "label": "DoorDash's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S226",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-broadcom-trades",
+      "label": "Cathie Wood's Latest Broadcom Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S227",
+      "url": "https://arketftracker.com/insights/how-much-broadcom-stock-does-ark-own",
+      "label": "How Much Broadcom Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S228",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-broadcom",
+      "label": "Is Cathie Wood Buying or Selling Broadcom?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S229",
+      "url": "https://arketftracker.com/insights/cathie-wood-broadcom-position-history",
+      "label": "Cathie Wood's Broadcom Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S230",
+      "url": "https://arketftracker.com/insights/broadcom-ark-portfolio-analysis",
+      "label": "Broadcom's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S231",
+      "url": "https://arketftracker.com/insights/how-much-intellia-therapeutics-stock-does-ark-own",
+      "label": "How Much Intellia Therapeutics Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S232",
+      "url": "https://arketftracker.com/insights/intellia-therapeutics-ark-portfolio-analysis",
+      "label": "Intellia Therapeutics's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S233",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-spacex-trades",
+      "label": "Cathie Wood's Latest SpaceX Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S234",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-spacex",
+      "label": "Is Cathie Wood Buying or Selling SpaceX?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S235",
+      "url": "https://arketftracker.com/insights/cathie-wood-spacex-position-history",
+      "label": "Cathie Wood's SpaceX Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S236",
+      "url": "https://arketftracker.com/insights/spacex-ark-portfolio-analysis",
+      "label": "SpaceX's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S237",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-anthropic-trades",
+      "label": "Cathie Wood's Latest Anthropic Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S238",
+      "url": "https://arketftracker.com/insights/anthropic-ark-portfolio-analysis",
+      "label": "Anthropic's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S239",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-absci-trades",
+      "label": "Cathie Wood's Latest Absci Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S240",
+      "url": "https://arketftracker.com/insights/how-much-absci-stock-does-ark-own",
+      "label": "How Much Absci Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S241",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-absci",
+      "label": "Is Cathie Wood Buying or Selling Absci?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S242",
+      "url": "https://arketftracker.com/insights/cathie-wood-absci-position-history",
+      "label": "Cathie Wood's Absci Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S243",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-guardant-health-trades",
+      "label": "Cathie Wood's Latest Guardant Health Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S244",
+      "url": "https://arketftracker.com/insights/how-much-guardant-health-stock-does-ark-own",
+      "label": "How Much Guardant Health Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S245",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-guardant-health",
+      "label": "Is Cathie Wood Buying or Selling Guardant Health?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S246",
+      "url": "https://arketftracker.com/insights/cathie-wood-guardant-health-position-history",
+      "label": "Cathie Wood's Guardant Health Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S247",
+      "url": "https://arketftracker.com/insights/how-much-bullish-stock-does-ark-own",
+      "label": "How Much Bullish Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S248",
+      "url": "https://arketftracker.com/insights/cathie-wood-bullish-position-history",
+      "label": "Cathie Wood's Bullish Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S249",
+      "url": "https://arketftracker.com/insights/bullish-ark-portfolio-analysis",
+      "label": "Bullish's Role in Cathie Wood's Portfolio",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S250",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-illumina-trades",
+      "label": "Cathie Wood's Latest Illumina Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S251",
+      "url": "https://arketftracker.com/insights/how-much-illumina-stock-does-ark-own",
+      "label": "How Much Illumina Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S252",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-illumina",
+      "label": "Is Cathie Wood Buying or Selling Illumina?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S253",
+      "url": "https://arketftracker.com/insights/cathie-wood-illumina-position-history",
+      "label": "Cathie Wood's Illumina Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S254",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-eli-lilly-trades",
+      "label": "Cathie Wood's Latest Eli Lilly Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S255",
+      "url": "https://arketftracker.com/insights/how-much-eli-lilly-stock-does-ark-own",
+      "label": "How Much Eli Lilly Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S256",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-eli-lilly",
+      "label": "Is Cathie Wood Buying or Selling Eli Lilly?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S257",
+      "url": "https://arketftracker.com/insights/cathie-wood-eli-lilly-position-history",
+      "label": "Cathie Wood's Eli Lilly Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S258",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-caredx-trades",
+      "label": "Cathie Wood's Latest CareDx Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S259",
+      "url": "https://arketftracker.com/insights/how-much-caredx-stock-does-ark-own",
+      "label": "How Much CareDx Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S260",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-caredx",
+      "label": "Is Cathie Wood Buying or Selling CareDx?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S261",
+      "url": "https://arketftracker.com/insights/cathie-wood-caredx-position-history",
+      "label": "Cathie Wood's CareDx Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S262",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-trimble-trades",
+      "label": "Cathie Wood's Latest Trimble Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S263",
+      "url": "https://arketftracker.com/insights/how-much-trimble-stock-does-ark-own",
+      "label": "How Much Trimble Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S264",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-trimble",
+      "label": "Is Cathie Wood Buying or Selling Trimble?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S265",
+      "url": "https://arketftracker.com/insights/cathie-wood-trimble-position-history",
+      "label": "Cathie Wood's Trimble Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S266",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-schrodinger-trades",
+      "label": "Cathie Wood's Latest Schrödinger Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S267",
+      "url": "https://arketftracker.com/insights/how-much-schrodinger-stock-does-ark-own",
+      "label": "How Much Schrödinger Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S268",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-schrodinger",
+      "label": "Is Cathie Wood Buying or Selling Schrödinger?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S269",
+      "url": "https://arketftracker.com/insights/cathie-wood-schrodinger-position-history",
+      "label": "Cathie Wood's Schrödinger Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S270",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-intuitive-machines-trades",
+      "label": "Cathie Wood's Latest Intuitive Machines Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S271",
+      "url": "https://arketftracker.com/insights/how-much-intuitive-machines-stock-does-ark-own",
+      "label": "How Much Intuitive Machines Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S272",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-intuitive-machines",
+      "label": "Is Cathie Wood Buying or Selling Intuitive Machines?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S273",
+      "url": "https://arketftracker.com/insights/cathie-wood-intuitive-machines-position-history",
+      "label": "Cathie Wood's Intuitive Machines Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S274",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-sofi-trades",
+      "label": "Cathie Wood's Latest SoFi Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S275",
+      "url": "https://arketftracker.com/insights/how-much-sofi-stock-does-ark-own",
+      "label": "How Much SoFi Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S276",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-sofi",
+      "label": "Is Cathie Wood Buying or Selling SoFi?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S277",
+      "url": "https://arketftracker.com/insights/cathie-wood-sofi-position-history",
+      "label": "Cathie Wood's SoFi Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S278",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-compass-pathways-trades",
+      "label": "Cathie Wood's Latest Compass Pathways Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S279",
+      "url": "https://arketftracker.com/insights/how-much-compass-pathways-stock-does-ark-own",
+      "label": "How Much Compass Pathways Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S280",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-compass-pathways",
+      "label": "Is Cathie Wood Buying or Selling Compass Pathways?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S281",
+      "url": "https://arketftracker.com/insights/cathie-wood-compass-pathways-position-history",
+      "label": "Cathie Wood's Compass Pathways Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S282",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-roblox-trades",
+      "label": "Cathie Wood's Latest Roblox Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S283",
+      "url": "https://arketftracker.com/insights/how-much-roblox-stock-does-ark-own",
+      "label": "How Much Roblox Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S284",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-roblox",
+      "label": "Is Cathie Wood Buying or Selling Roblox?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S285",
+      "url": "https://arketftracker.com/insights/cathie-wood-roblox-position-history",
+      "label": "Cathie Wood's Roblox Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S286",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-adaptive-biotechnologies-trades",
+      "label": "Cathie Wood's Latest Adaptive Biotechnologies Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S287",
+      "url": "https://arketftracker.com/insights/how-much-adaptive-biotechnologies-stock-does-ark-own",
+      "label": "How Much Adaptive Biotechnologies Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S288",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-adaptive-biotechnologies",
+      "label": "Is Cathie Wood Buying or Selling Adaptive Biotechnologies?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S289",
+      "url": "https://arketftracker.com/insights/cathie-wood-adaptive-biotechnologies-position-history",
+      "label": "Cathie Wood's Adaptive Biotechnologies Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S290",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-prime-medicine-trades",
+      "label": "Cathie Wood's Latest Prime Medicine Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S291",
+      "url": "https://arketftracker.com/insights/how-much-prime-medicine-stock-does-ark-own",
+      "label": "How Much Prime Medicine Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S292",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-prime-medicine",
+      "label": "Is Cathie Wood Buying or Selling Prime Medicine?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S293",
+      "url": "https://arketftracker.com/insights/cathie-wood-prime-medicine-position-history",
+      "label": "Cathie Wood's Prime Medicine Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S294",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-crowdstrike-trades",
+      "label": "Cathie Wood's Latest CrowdStrike Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S295",
+      "url": "https://arketftracker.com/insights/how-much-crowdstrike-stock-does-ark-own",
+      "label": "How Much CrowdStrike Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S296",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-crowdstrike",
+      "label": "Is Cathie Wood Buying or Selling CrowdStrike?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S297",
+      "url": "https://arketftracker.com/insights/cathie-wood-crowdstrike-position-history",
+      "label": "Cathie Wood's CrowdStrike Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S298",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-airbnb-trades",
+      "label": "Cathie Wood's Latest Airbnb Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S299",
+      "url": "https://arketftracker.com/insights/how-much-airbnb-stock-does-ark-own",
+      "label": "How Much Airbnb Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S300",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-airbnb",
+      "label": "Is Cathie Wood Buying or Selling Airbnb?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S301",
+      "url": "https://arketftracker.com/insights/cathie-wood-airbnb-position-history",
+      "label": "Cathie Wood's Airbnb Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S302",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-mercadolibre-trades",
+      "label": "Cathie Wood's Latest MercadoLibre Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S303",
+      "url": "https://arketftracker.com/insights/how-much-mercadolibre-stock-does-ark-own",
+      "label": "How Much MercadoLibre Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S304",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-mercadolibre",
+      "label": "Is Cathie Wood Buying or Selling MercadoLibre?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S305",
+      "url": "https://arketftracker.com/insights/cathie-wood-mercadolibre-position-history",
+      "label": "Cathie Wood's MercadoLibre Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S306",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-nurix-therapeutics-trades",
+      "label": "Cathie Wood's Latest Nurix Therapeutics Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S307",
+      "url": "https://arketftracker.com/insights/how-much-nurix-therapeutics-stock-does-ark-own",
+      "label": "How Much Nurix Therapeutics Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S308",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-nurix-therapeutics",
+      "label": "Is Cathie Wood Buying or Selling Nurix Therapeutics?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S309",
+      "url": "https://arketftracker.com/insights/cathie-wood-nurix-therapeutics-position-history",
+      "label": "Cathie Wood's Nurix Therapeutics Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S310",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-toast-trades",
+      "label": "Cathie Wood's Latest Toast Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S311",
+      "url": "https://arketftracker.com/insights/how-much-toast-stock-does-ark-own",
+      "label": "How Much Toast Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S312",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-toast",
+      "label": "Is Cathie Wood Buying or Selling Toast?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S313",
+      "url": "https://arketftracker.com/insights/cathie-wood-toast-position-history",
+      "label": "Cathie Wood's Toast Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S314",
+      "url": "https://arketftracker.com/insights/how-much-symbotic-stock-does-ark-own",
+      "label": "How Much Symbotic Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S315",
+      "url": "https://arketftracker.com/insights/cathie-wood-symbotic-position-history",
+      "label": "Cathie Wood's Symbotic Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S316",
+      "url": "https://arketftracker.com/insights/how-much-joby-aviation-stock-does-ark-own",
+      "label": "How Much Joby Aviation Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S317",
+      "url": "https://arketftracker.com/insights/cathie-wood-joby-aviation-position-history",
+      "label": "Cathie Wood's Joby Aviation Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S318",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-pacific-biosciences-trades",
+      "label": "Cathie Wood's Latest Pacific Biosciences Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S319",
+      "url": "https://arketftracker.com/insights/how-much-pacific-biosciences-stock-does-ark-own",
+      "label": "How Much Pacific Biosciences Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S320",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-pacific-biosciences",
+      "label": "Is Cathie Wood Buying or Selling Pacific Biosciences?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S321",
+      "url": "https://arketftracker.com/insights/cathie-wood-pacific-biosciences-position-history",
+      "label": "Cathie Wood's Pacific Biosciences Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S322",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-alamar-biosciences-trades",
+      "label": "Cathie Wood's Latest Alamar Biosciences Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S323",
+      "url": "https://arketftracker.com/insights/how-much-alamar-biosciences-stock-does-ark-own",
+      "label": "How Much Alamar Biosciences Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S324",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-alamar-biosciences",
+      "label": "Is Cathie Wood Buying or Selling Alamar Biosciences?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S325",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-rubrik-trades",
+      "label": "Cathie Wood's Latest Rubrik Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S326",
+      "url": "https://arketftracker.com/insights/how-much-rubrik-stock-does-ark-own",
+      "label": "How Much Rubrik Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S327",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-rubrik",
+      "label": "Is Cathie Wood Buying or Selling Rubrik?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S328",
+      "url": "https://arketftracker.com/insights/cathie-wood-rubrik-position-history",
+      "label": "Cathie Wood's Rubrik Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S329",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-gitlab-trades",
+      "label": "Cathie Wood's Latest GitLab Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S330",
+      "url": "https://arketftracker.com/insights/how-much-gitlab-stock-does-ark-own",
+      "label": "How Much GitLab Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S331",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-gitlab",
+      "label": "Is Cathie Wood Buying or Selling GitLab?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S332",
+      "url": "https://arketftracker.com/insights/cathie-wood-gitlab-position-history",
+      "label": "Cathie Wood's GitLab Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S333",
+      "url": "https://arketftracker.com/insights/how-much-spotify-stock-does-ark-own",
+      "label": "How Much Spotify Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S334",
+      "url": "https://arketftracker.com/insights/cathie-wood-spotify-position-history",
+      "label": "Cathie Wood's Spotify Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S335",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-intuitive-surgical-trades",
+      "label": "Cathie Wood's Latest Intuitive Surgical Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S336",
+      "url": "https://arketftracker.com/insights/how-much-intuitive-surgical-stock-does-ark-own",
+      "label": "How Much Intuitive Surgical Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S337",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-intuitive-surgical",
+      "label": "Is Cathie Wood Buying or Selling Intuitive Surgical?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S338",
+      "url": "https://arketftracker.com/insights/cathie-wood-intuitive-surgical-position-history",
+      "label": "Cathie Wood's Intuitive Surgical Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S339",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-komatsu-trades",
+      "label": "Cathie Wood's Latest Komatsu Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S340",
+      "url": "https://arketftracker.com/insights/how-much-komatsu-stock-does-ark-own",
+      "label": "How Much Komatsu Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S341",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-komatsu",
+      "label": "Is Cathie Wood Buying or Selling Komatsu?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S342",
+      "url": "https://arketftracker.com/insights/cathie-wood-komatsu-position-history",
+      "label": "Cathie Wood's Komatsu Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S343",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-butterfly-network-trades",
+      "label": "Cathie Wood's Latest Butterfly Network Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S344",
+      "url": "https://arketftracker.com/insights/how-much-butterfly-network-stock-does-ark-own",
+      "label": "How Much Butterfly Network Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S345",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-butterfly-network",
+      "label": "Is Cathie Wood Buying or Selling Butterfly Network?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S346",
+      "url": "https://arketftracker.com/insights/cathie-wood-butterfly-network-position-history",
+      "label": "Cathie Wood's Butterfly Network Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S347",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-datadog-trades",
+      "label": "Cathie Wood's Latest Datadog Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S348",
+      "url": "https://arketftracker.com/insights/how-much-datadog-stock-does-ark-own",
+      "label": "How Much Datadog Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S349",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-datadog",
+      "label": "Is Cathie Wood Buying or Selling Datadog?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S350",
+      "url": "https://arketftracker.com/insights/cathie-wood-datadog-position-history",
+      "label": "Cathie Wood's Datadog Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S351",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-cerus-trades",
+      "label": "Cathie Wood's Latest Cerus Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S352",
+      "url": "https://arketftracker.com/insights/how-much-cerus-stock-does-ark-own",
+      "label": "How Much Cerus Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S353",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-cerus",
+      "label": "Is Cathie Wood Buying or Selling Cerus?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S354",
+      "url": "https://arketftracker.com/insights/cathie-wood-cerus-position-history",
+      "label": "Cathie Wood's Cerus Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S355",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-arcturus-therapeutics-trades",
+      "label": "Cathie Wood's Latest Arcturus Therapeutics Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S356",
+      "url": "https://arketftracker.com/insights/how-much-arcturus-therapeutics-stock-does-ark-own",
+      "label": "How Much Arcturus Therapeutics Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S357",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-arcturus-therapeutics",
+      "label": "Is Cathie Wood Buying or Selling Arcturus Therapeutics?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S358",
+      "url": "https://arketftracker.com/insights/cathie-wood-arcturus-therapeutics-position-history",
+      "label": "Cathie Wood's Arcturus Therapeutics Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S359",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-ionis-pharmaceuticals-trades",
+      "label": "Cathie Wood's Latest Ionis Pharmaceuticals Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S360",
+      "url": "https://arketftracker.com/insights/how-much-ionis-pharmaceuticals-stock-does-ark-own",
+      "label": "How Much Ionis Pharmaceuticals Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S361",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-ionis-pharmaceuticals",
+      "label": "Is Cathie Wood Buying or Selling Ionis Pharmaceuticals?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S362",
+      "url": "https://arketftracker.com/insights/cathie-wood-ionis-pharmaceuticals-position-history",
+      "label": "Cathie Wood's Ionis Pharmaceuticals Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S363",
+      "url": "https://arketftracker.com/insights/how-much-elbit-systems-stock-does-ark-own",
+      "label": "How Much Elbit Systems Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S364",
+      "url": "https://arketftracker.com/insights/cathie-wood-elbit-systems-position-history",
+      "label": "Cathie Wood's Elbit Systems Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S365",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-scribe-therapeutics-trades",
+      "label": "Cathie Wood's Latest Scribe Therapeutics Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S366",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-scribe-therapeutics",
+      "label": "Is Cathie Wood Buying or Selling Scribe Therapeutics?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S367",
+      "url": "https://arketftracker.com/insights/cathie-wood-scribe-therapeutics-position-history",
+      "label": "Cathie Wood's Scribe Therapeutics Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S368",
+      "url": "https://arketftracker.com/insights/how-much-cameco-stock-does-ark-own",
+      "label": "How Much Cameco Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S369",
+      "url": "https://arketftracker.com/insights/cathie-wood-cameco-position-history",
+      "label": "Cathie Wood's Cameco Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S370",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-aurora-innovation-trades",
+      "label": "Cathie Wood's Latest Aurora Innovation Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S371",
+      "url": "https://arketftracker.com/insights/how-much-aurora-innovation-stock-does-ark-own",
+      "label": "How Much Aurora Innovation Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S372",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-aurora-innovation",
+      "label": "Is Cathie Wood Buying or Selling Aurora Innovation?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S373",
+      "url": "https://arketftracker.com/insights/cathie-wood-aurora-innovation-position-history",
+      "label": "Cathie Wood's Aurora Innovation Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S374",
+      "url": "https://arketftracker.com/insights/how-much-synopsys-stock-does-ark-own",
+      "label": "How Much Synopsys Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S375",
+      "url": "https://arketftracker.com/insights/cathie-wood-synopsys-position-history",
+      "label": "Cathie Wood's Synopsys Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S376",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-generate-biomedicines-trades",
+      "label": "Cathie Wood's Latest Generate Biomedicines Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S377",
+      "url": "https://arketftracker.com/insights/how-much-generate-biomedicines-stock-does-ark-own",
+      "label": "How Much Generate Biomedicines Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S378",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-generate-biomedicines",
+      "label": "Is Cathie Wood Buying or Selling Generate Biomedicines?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S379",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-kymera-therapeutics-trades",
+      "label": "Cathie Wood's Latest Kymera Therapeutics Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S380",
+      "url": "https://arketftracker.com/insights/cathie-wood-kymera-therapeutics-position-history",
+      "label": "Cathie Wood's Kymera Therapeutics Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S381",
+      "url": "https://arketftracker.com/insights/how-much-genius-sports-stock-does-ark-own",
+      "label": "How Much Genius Sports Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S382",
+      "url": "https://arketftracker.com/insights/cathie-wood-genius-sports-position-history",
+      "label": "Cathie Wood's Genius Sports Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S383",
+      "url": "https://arketftracker.com/insights/how-much-908-devices-stock-does-ark-own",
+      "label": "How Much 908 Devices Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S384",
+      "url": "https://arketftracker.com/insights/cathie-wood-908-devices-position-history",
+      "label": "Cathie Wood's 908 Devices Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S385",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-everpure-trades",
+      "label": "Cathie Wood's Latest Everpure Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S386",
+      "url": "https://arketftracker.com/insights/how-much-everpure-stock-does-ark-own",
+      "label": "How Much Everpure Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S387",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-everpure",
+      "label": "Is Cathie Wood Buying or Selling Everpure?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S388",
+      "url": "https://arketftracker.com/insights/cathie-wood-everpure-position-history",
+      "label": "Cathie Wood's Everpure Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S389",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-caterpillar-trades",
+      "label": "Cathie Wood's Latest Caterpillar Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S390",
+      "url": "https://arketftracker.com/insights/how-much-caterpillar-stock-does-ark-own",
+      "label": "How Much Caterpillar Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S391",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-caterpillar",
+      "label": "Is Cathie Wood Buying or Selling Caterpillar?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S392",
+      "url": "https://arketftracker.com/insights/cathie-wood-caterpillar-position-history",
+      "label": "Cathie Wood's Caterpillar Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S393",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-freenome-trades",
+      "label": "Cathie Wood's Latest Freenome Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S394",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-freenome",
+      "label": "Is Cathie Wood Buying or Selling Freenome?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S395",
+      "url": "https://arketftracker.com/insights/cathie-wood-freenome-position-history",
+      "label": "Cathie Wood's Freenome Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S396",
+      "url": "https://arketftracker.com/insights/how-much-nu-holdings-stock-does-ark-own",
+      "label": "How Much Nu Holdings Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S397",
+      "url": "https://arketftracker.com/insights/cathie-wood-nu-holdings-position-history",
+      "label": "Cathie Wood's Nu Holdings Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S398",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-snowflake-trades",
+      "label": "Cathie Wood's Latest Snowflake Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S399",
+      "url": "https://arketftracker.com/insights/how-much-snowflake-stock-does-ark-own",
+      "label": "How Much Snowflake Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S400",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-snowflake",
+      "label": "Is Cathie Wood Buying or Selling Snowflake?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S401",
+      "url": "https://arketftracker.com/insights/cathie-wood-snowflake-position-history",
+      "label": "Cathie Wood's Snowflake Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S402",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-oklo-trades",
+      "label": "Cathie Wood's Latest Oklo Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S403",
+      "url": "https://arketftracker.com/insights/how-much-oklo-stock-does-ark-own",
+      "label": "How Much Oklo Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S404",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-oklo",
+      "label": "Is Cathie Wood Buying or Selling Oklo?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S405",
+      "url": "https://arketftracker.com/insights/cathie-wood-oklo-position-history",
+      "label": "Cathie Wood's Oklo Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S406",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-kodiak-ai-trades",
+      "label": "Cathie Wood's Latest Kodiak AI Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S407",
+      "url": "https://arketftracker.com/insights/how-much-kodiak-ai-stock-does-ark-own",
+      "label": "How Much Kodiak AI Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S408",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-kodiak-ai",
+      "label": "Is Cathie Wood Buying or Selling Kodiak AI?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S409",
+      "url": "https://arketftracker.com/insights/cathie-wood-kodiak-ai-position-history",
+      "label": "Cathie Wood's Kodiak AI Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S410",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-netflix-trades",
+      "label": "Cathie Wood's Latest Netflix Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S411",
+      "url": "https://arketftracker.com/insights/how-much-netflix-stock-does-ark-own",
+      "label": "How Much Netflix Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S412",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-netflix",
+      "label": "Is Cathie Wood Buying or Selling Netflix?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S413",
+      "url": "https://arketftracker.com/insights/cathie-wood-netflix-position-history",
+      "label": "Cathie Wood's Netflix Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S414",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-figma-trades",
+      "label": "Cathie Wood's Latest Figma Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S415",
+      "url": "https://arketftracker.com/insights/how-much-figma-stock-does-ark-own",
+      "label": "How Much Figma Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S416",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-figma",
+      "label": "Is Cathie Wood Buying or Selling Figma?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S417",
+      "url": "https://arketftracker.com/insights/cathie-wood-figma-position-history",
+      "label": "Cathie Wood's Figma Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S418",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-weride-trades",
+      "label": "Cathie Wood's Latest WeRide Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S419",
+      "url": "https://arketftracker.com/insights/how-much-weride-stock-does-ark-own",
+      "label": "How Much WeRide Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S420",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-weride",
+      "label": "Is Cathie Wood Buying or Selling WeRide?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S421",
+      "url": "https://arketftracker.com/insights/cathie-wood-weride-position-history",
+      "label": "Cathie Wood's WeRide Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S422",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-baidu-trades",
+      "label": "Cathie Wood's Latest Baidu Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S423",
+      "url": "https://arketftracker.com/insights/how-much-baidu-stock-does-ark-own",
+      "label": "How Much Baidu Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S424",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-baidu",
+      "label": "Is Cathie Wood Buying or Selling Baidu?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S425",
+      "url": "https://arketftracker.com/insights/cathie-wood-baidu-position-history",
+      "label": "Cathie Wood's Baidu Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S426",
+      "url": "https://arketftracker.com/insights/how-much-klarna-stock-does-ark-own",
+      "label": "How Much Klarna Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S427",
+      "url": "https://arketftracker.com/insights/cathie-wood-klarna-position-history",
+      "label": "Cathie Wood's Klarna Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S428",
+      "url": "https://arketftracker.com/insights/how-much-sea-limited-stock-does-ark-own",
+      "label": "How Much Sea Limited Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S429",
+      "url": "https://arketftracker.com/insights/cathie-wood-sea-limited-position-history",
+      "label": "Cathie Wood's Sea Limited Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S430",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-iambic-therapeutics-trades",
+      "label": "Cathie Wood's Latest Iambic Therapeutics Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S431",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-futu-holdings-trades",
+      "label": "Cathie Wood's Latest Futu Holdings Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S432",
+      "url": "https://arketftracker.com/insights/how-much-futu-holdings-stock-does-ark-own",
+      "label": "How Much Futu Holdings Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S433",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-futu-holdings",
+      "label": "Is Cathie Wood Buying or Selling Futu Holdings?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S434",
+      "url": "https://arketftracker.com/insights/cathie-wood-futu-holdings-position-history",
+      "label": "Cathie Wood's Futu Holdings Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S435",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-pony-ai-trades",
+      "label": "Cathie Wood's Latest Pony AI Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S436",
+      "url": "https://arketftracker.com/insights/how-much-pony-ai-stock-does-ark-own",
+      "label": "How Much Pony AI Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S437",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-pony-ai",
+      "label": "Is Cathie Wood Buying or Selling Pony AI?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S438",
+      "url": "https://arketftracker.com/insights/cathie-wood-pony-ai-position-history",
+      "label": "Cathie Wood's Pony AI Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S439",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-teledyne-technologies-trades",
+      "label": "Cathie Wood's Latest Teledyne Technologies Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S440",
+      "url": "https://arketftracker.com/insights/how-much-teledyne-technologies-stock-does-ark-own",
+      "label": "How Much Teledyne Technologies Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S441",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-teledyne-technologies",
+      "label": "Is Cathie Wood Buying or Selling Teledyne Technologies?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S442",
+      "url": "https://arketftracker.com/insights/cathie-wood-teledyne-technologies-position-history",
+      "label": "Cathie Wood's Teledyne Technologies Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S443",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-securitize-trades",
+      "label": "Cathie Wood's Latest Securitize Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S444",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-securitize",
+      "label": "Is Cathie Wood Buying or Selling Securitize?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S445",
+      "url": "https://arketftracker.com/insights/cathie-wood-securitize-position-history",
+      "label": "Cathie Wood's Securitize Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S446",
+      "url": "https://arketftracker.com/insights/how-much-quantum-si-stock-does-ark-own",
+      "label": "How Much Quantum-Si Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S447",
+      "url": "https://arketftracker.com/insights/cathie-wood-quantum-si-position-history",
+      "label": "Cathie Wood's Quantum-Si Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S448",
+      "url": "https://arketftracker.com/insights/how-much-lockheed-martin-stock-does-ark-own",
+      "label": "How Much Lockheed Martin Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S449",
+      "url": "https://arketftracker.com/insights/cathie-wood-lockheed-martin-position-history",
+      "label": "Cathie Wood's Lockheed Martin Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S450",
+      "url": "https://arketftracker.com/insights/how-much-etoro-stock-does-ark-own",
+      "label": "How Much eToro Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S451",
+      "url": "https://arketftracker.com/insights/cathie-wood-etoro-position-history",
+      "label": "Cathie Wood's eToro Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S452",
+      "url": "https://arketftracker.com/insights/how-much-paypay-stock-does-ark-own",
+      "label": "How Much PayPay Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S453",
+      "url": "https://arketftracker.com/insights/cathie-wood-paypay-position-history",
+      "label": "Cathie Wood's PayPay Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S454",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-heico-trades",
+      "label": "Cathie Wood's Latest HEICO Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S455",
+      "url": "https://arketftracker.com/insights/how-much-heico-stock-does-ark-own",
+      "label": "How Much HEICO Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S456",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-heico",
+      "label": "Is Cathie Wood Buying or Selling HEICO?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S457",
+      "url": "https://arketftracker.com/insights/cathie-wood-heico-position-history",
+      "label": "Cathie Wood's HEICO Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S458",
+      "url": "https://arketftracker.com/insights/cathie-wood-latest-canton-strategic-holdings-trades",
+      "label": "Cathie Wood's Latest Canton Strategic Holdings Trades",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S459",
+      "url": "https://arketftracker.com/insights/how-much-canton-strategic-holdings-stock-does-ark-own",
+      "label": "How Much Canton Strategic Holdings Stock Does ARK Own?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S460",
+      "url": "https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-canton-strategic-holdings",
+      "label": "Is Cathie Wood Buying or Selling Canton Strategic Holdings?",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S461",
+      "url": "https://arketftracker.com/insights/cathie-wood-canton-strategic-holdings-position-history",
+      "label": "Cathie Wood's Canton Strategic Holdings Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S462",
+      "url": "https://arketftracker.com/insights/cathie-wood-autodesk-position-history",
+      "label": "Cathie Wood's Autodesk Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S463",
+      "url": "https://arketftracker.com/insights/cathie-wood-3d-systems-position-history",
+      "label": "Cathie Wood's 3D Systems Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S464",
+      "url": "https://arketftracker.com/insights/cathie-wood-monday-com-position-history",
+      "label": "Cathie Wood's monday.com Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S465",
+      "url": "https://arketftracker.com/insights/cathie-wood-materialise-position-history",
+      "label": "Cathie Wood's Materialise Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S466",
+      "url": "https://arketftracker.com/insights/cathie-wood-nano-dimension-position-history",
+      "label": "Cathie Wood's Nano Dimension Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S467",
+      "url": "https://arketftracker.com/insights/cathie-wood-proto-labs-position-history",
+      "label": "Cathie Wood's Proto Labs Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S468",
+      "url": "https://arketftracker.com/insights/cathie-wood-stratasys-position-history",
+      "label": "Cathie Wood's Stratasys Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S469",
+      "url": "https://arketftracker.com/insights/cathie-wood-wix-position-history",
+      "label": "Cathie Wood's Wix Position History",
+      "kind": "article",
+      "status": "http-200",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S470",
+      "url": "https://arketftracker.com/etfs/combined/stocks/pltr",
+      "label": "Palantir (PLTR) Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21",
+      "status": "http-200"
+    },
+    {
+      "id": "S471",
+      "url": "https://arketftracker.com/etfs/combined/stocks/crwv",
+      "label": "CoreWeave (CRWV) Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21",
+      "status": "http-200"
+    },
+    {
+      "id": "S472",
+      "url": "https://arketftracker.com/etfs/combined/stocks/sofi",
+      "label": "SOFI Stock Holdings Across Cathie Wood's ARK ETFs",
+      "kind": "product",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21",
+      "status": "http-200"
+    },
+    {
+      "id": "ARK",
+      "url": "https://www.ark-funds.com/ark-trade-notifications",
+      "label": "ARK trade notifications",
+      "kind": "issuer",
+      "status": "issuer-page",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S473",
+      "url": "https://www.ark-funds.com/our-etfs",
+      "label": "ARK ETF directory",
+      "kind": "issuer",
+      "status": "issuer-page",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S474",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+      "label": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "kind": "issuer",
+      "status": "issuer-page",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    },
+    {
+      "id": "S475",
+      "url": "https://www.ark-funds.com/funds/arkk",
+      "label": "ARKK holdings download options",
+      "kind": "issuer",
+      "status": "issuer-page",
+      "checked": "2026-12-22",
+      "review_by": "2027-01-21"
+    }
+  ]
+}
