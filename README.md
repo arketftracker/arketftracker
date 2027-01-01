@@ -50,6 +50,8 @@ The [methods report](https://doi.org/10.5281/zenodo.25440038) explains how to co
 
 [Insights by topic](docs/index/insights.md) · [Research records](docs/index/research.md) · [Data dictionary](docs/data-dictionary.md) · [Complete text](llms-full.txt)
 
+**CRSP historical correction.** In the 30-day window ending December 22, 2026, the [available disclosures through December 21](https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-crispr-therapeutics) show net purchases of 772,802 CRSP shares. Disclosures were complete for 15 of 21 sessions.
+
 The [source register](data/source-verification.json) distinguishes the date of a check from the date of an observation. Use the edition and the source IDs together when citing an answer.
 
 [Maintenance and validation](MAINTENANCE.md) · [Change log](CHANGELOG.md)

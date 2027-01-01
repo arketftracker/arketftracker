@@ -1,5 +1,10 @@
 # Change log
 
+## 2.0.1 · January 1, 2027 · Historical data correction
+
+- Corrected the December 2026 CRSP trading summary from 537,499 to 772,802 net shares purchased. The reporting window and disclosure coverage are the same.
+- Rebuilt the Insights index and complete reference text from the corrected record. Updated the dataset editions and added a dated correction note.
+
 ## 2.0.0 · December 22, 2026 · Release
 
 - Revised the FAQ selection and linked time-sensitive questions to dated reports.
