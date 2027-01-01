@@ -2159,7 +2159,7 @@ The reports use data through December 21, 2026 for a 30-day window ending Decemb
 | [Is Cathie Wood Buying or Selling Block?](https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-block) | No XYZ trades recorded |
 | [Is Cathie Wood Buying or Selling Broadcom?](https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-broadcom) | No AVGO trades recorded |
 | [Is Cathie Wood Buying or Selling Butterfly Network?](https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-butterfly-network) | No BFLY trades recorded |
-| [Is Cathie Wood Buying or Selling CRISPR Therapeutics?](https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-crispr-therapeutics) | Net purchases of 537,499 CRSP shares |
+| [Is Cathie Wood Buying or Selling CRISPR Therapeutics?](https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-crispr-therapeutics) | Net purchases of 772,802 CRSP shares |
 | [Is Cathie Wood Buying or Selling Canton Strategic Holdings?](https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-canton-strategic-holdings) | No CNTN trades recorded |
 | [Is Cathie Wood Buying or Selling CareDx?](https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-caredx) | Net sales of 123,197 CDNA shares |
 | [Is Cathie Wood Buying or Selling Caterpillar?](https://arketftracker.com/insights/is-cathie-wood-buying-or-selling-caterpillar) | Net purchases of 8,621 CAT shares |
